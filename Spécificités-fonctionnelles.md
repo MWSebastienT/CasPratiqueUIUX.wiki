@@ -1,5 +1,7 @@
-Les spécificités fonctionnelles pour Le bon coin : 
+ ## Les spécificités fonctionnelles pour Le bon coin : 
 
 - Une carte facilement identifiable afin de cliquer sur les départements 
 
-- Deposer une annonce doit être simple avec un formulaire facile a prendre en main
+- Déposer une annonce doit être simple avec un formulaire facile a prendre en main
+
+- Faire un site relativement simple pour que la navigation soit simple et compréhensible pour tous
