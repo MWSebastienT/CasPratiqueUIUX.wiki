@@ -1,3 +1,5 @@
 # Contexte de la refonte 
 
-La refonte va permettre d'avoir une meilleure accessibilité sur tout média 
+Les utilisateurs du site LeBonCoin.fr ont émis des améliorations afin d'améliorer les performances de l'application : 
+
+ - La refonte va permettre d'avoir une meilleure accessibilité sur tout média 
