@@ -1,5 +1,7 @@
 # Fiche Personas
 
+![](http://c8.alamy.com/comp/C85105/mature-electrician-working-in-white-hard-hat-with-cables-and-wires-C85105.jpg)
+
 ## Richard 44 ans, divorcé, 4 enfants, Creil.
 
 **Profession:** Technicien électrique DARTY
@@ -12,17 +14,23 @@ Les hommes, au nombre de 10,3 millions au mois de mars 2014, sont plus nombreux 
 
 ![](https://i.imgur.com/RRqEp1r.png)
 
+![](https://thumb1.shutterstock.com/display_pic_with_logo/698308/756067300/stock-photo-african-american-bank-manager-owner-ceo-business-man-standing-confidently-with-pride-in-financial-756067300.jpg)
+
 ## Walter Calion
 
 **Profession:** Chef d'entreprise
 **Situation Familiale:** Marié, 2 enfants
 **Utilise le bon coin pour faire louer ses locaux pro**
 
+![](https://thumbs.dreamstime.com/z/cute-woman-kid-playing-together-indoor-women-play-47040530.jpg)
+
 ## Sophie Retrop
 
 **Profession:** Femme au foyer
 **Situation Familiale:** Divorcée, 1 enfants
 **Elle cherche des meubles en bois**
+
+![](http://www.saga.co.uk/contentlibrary/saga/publishing/verticals/money/personal-finance/giving/pay-grandchild-student-loan-shutterstock_204870994.jpg)
 
 ## Jeanne LaTrou
 
