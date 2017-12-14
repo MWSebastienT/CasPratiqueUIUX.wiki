@@ -7,4 +7,4 @@
 Ces principales concurrents de LeBonCoin sont très loin du nombre d'annonce de ce dernier qui s'élève à 	
 25 280 000 annonces
 
-LeBonCoin est donc le leader incontesté des annonces gratuites même une grosse entreprise comme ebay ne rivalise pas dans ce domaine avec ce dernier. Il faudra une force de frappe financière conséquente pour détronner le roi 
+LeBonCoin est donc le leader incontesté des annonces gratuites même une grosse entreprise comme ebay ne rivalise pas dans ce domaine avec ce dernier. Il faudra une force de frappe financière conséquente pour détrôner la facilité d'utilisation de LeBonCoin.
