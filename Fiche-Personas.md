@@ -1,13 +1,5 @@
 # Fiche Personas
 
-![](http://c8.alamy.com/comp/C85105/mature-electrician-working-in-white-hard-hat-with-cables-and-wires-C85105.jpg)
-
-## Richard 44 ans, divorcé, 4 enfants, Creil.
-
-**Profession:** Technicien électrique DARTY
-**Situation Familiale:** Divorcé, 4 enfants.
-**Utilise le bon coin pour proposé ces services de bricolage.**
-
 L'utilisateur type de Leboncoin est un homme, vivant dans la région Nord, entre 35 et 44 ans avec un revenu de 0 à 11 999 euros par ans.
 
 Les hommes, au nombre de 10,3 millions au mois de mars 2014, sont plus nombreux que les femmes qui sont 9,2 millions.
@@ -15,6 +7,15 @@ Les hommes, au nombre de 10,3 millions au mois de mars 2014, sont plus nombreux 
 ![](https://i.imgur.com/RRqEp1r.png)
 
 ![](https://thumb1.shutterstock.com/display_pic_with_logo/698308/756067300/stock-photo-african-american-bank-manager-owner-ceo-business-man-standing-confidently-with-pride-in-financial-756067300.jpg)
+
+
+![](http://c8.alamy.com/comp/C85105/mature-electrician-working-in-white-hard-hat-with-cables-and-wires-C85105.jpg)
+
+## Richard 44 ans, divorcé, 4 enfants, Creil.
+
+**Profession:** Technicien électrique DARTY
+**Situation Familiale:** Divorcé, 4 enfants.
+**Utilise le bon coin pour proposé ces services de bricolage.**
 
 ## Walter Calion
 
