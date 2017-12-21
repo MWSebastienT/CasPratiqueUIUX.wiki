@@ -1,8 +1,6 @@
 # Contexte de la refonte 
 
-Les utilisateurs du site LeBonCoin.fr ont émis des améliorations afin d'améliorer les performances de l'application : 
-
- - La refonte va permettre d'avoir une meilleure accessibilité sur tout média 
+Le Bon Coin fait appelle à nous pour effectuer une refonte de sa homepage, le taux de rebond est trop haut. La refonte va permettre d'avoir une meilleure accessibilité sur tout média 
 
 # Concurence
 
